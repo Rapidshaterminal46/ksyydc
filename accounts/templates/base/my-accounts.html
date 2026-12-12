@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Signup{% endblock %}
+{% block content %}
+
+<section class="why_section">
+    <div class="container">
+        <h1>My Account </h1>
+        <div class="row">
+            <a class="btn btn-outline-secondary" href="{% url 'cart' %}">My Cart</a>
+
+            <form action="{% url 'logout' %}" method="post">
+                {% csrf_token %}
+                <button class="btn btn-outline-danger" type="submit">Logout</button>
+            </form>
+        </div>
+    </div>
+</section>
+{% endblock %}
